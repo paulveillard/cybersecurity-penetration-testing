@@ -631,6 +631,7 @@ See also [awesome-osint](https://github.com/jivoi/awesome-osint).
 * [WhatBreach](https://github.com/Ekultek/WhatBreach) - Search email addresses and discover all known breaches that this email has been seen in, and download the breached database if it is publicly available.
 * [Hudson Rock](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools) - Free cybercrime intelligence toolset to check if a specific digital asset was compromised in global Infostealer malware attacks
 * [Opsis](https://useopsis.com/) - Find the accounts linked to an email address, username or domain across 1000+ source modules (freemium).
+* [QuorumProof DMARC Checker](https://quorumproof.com/tools/dmarc-checker/) - Free browser lookup for domain DMARC TXT records (p, sp, adkim, aspf, rua) and draft policy validation without signup.
 
 ### Metadata harvesting and analysis
 
