@@ -650,6 +650,7 @@ See also [awesome-osint](https://github.com/jivoi/awesome-osint).
 * [CertGraph](https://github.com/lanrat/certgraph) - Crawls a domain's SSL/TLS certificates for its certificate alternative names.
 * [GhostProject](https://ghostproject.fr/) - Searchable database of billions of cleartext passwords, partially visible for free.
 * [NetBootcamp OSINT Tools](http://netbootcamp.org/osinttools/) - Collection of OSINT links and custom Web interfaces to other services.
+* [NetAPI](https://netapi.com/datasets-all-domains/) - Daily datasets of all registered domains in 1,400+ TLDs with nameservers, IP, registrar and WHOIS dates, plus daily lists of the domains registered and deleted in the last 24 hours.
 * [OSINT Framework](http://osintframework.com/) - Collection of various OSINT tools broken out by category.
 * [WiGLE.net](https://wigle.net/) - Information about wireless networks world-wide, with user-friendly desktop and web applications.
 
